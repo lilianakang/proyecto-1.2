@@ -1,0 +1,87 @@
+body {
+    background-color: #2C2A4A;
+}
+
+footer {
+    background-color: #DAEDFF;
+}
+
+img {
+    width: 300px;
+    height: 200px;
+    text-align: center;
+}
+
+#container1 {
+    background-color: #DAEDFF;
+}
+
+.container2 {
+    background-color: #DAEDFF;
+}
+
+h1 {
+    color: #2C2A4A;
+    background-color: #DAEDFF;
+    text-align: center;
+    font-family: "Instrument Serif", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    backdrop-filter: blur(100px);
+}
+
+#juegos {
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 20px;
+    color: #DAEDFF;
+    text-align: center;
+    border: 5px solid#4F518C;
+    padding: 10px;
+
+}
+
+h2 {
+    color: #DAEDFF;
+    text-align: center;
+
+}
+
+h3 {
+    text-align: center;
+    color: #2C2A4A;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #DAEDFF;
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+img {
+    width: 297px;
+    height: 210px;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+nav {
+    text-align: center;
+    color: #DAEDFF;
+
+}
+
+p {
+    color: #2C2A4A;
+    text-align: left;
+    font-size: 15px;
+}
+
+a:visited {
+    color: #DAEDFF;
+}
